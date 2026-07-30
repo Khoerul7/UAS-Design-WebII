@@ -1,0 +1,86 @@
+/* ---------------------------------------------------------------
+   Design tokens — "Meja Tulis" (Editorial Desk) theme
+   A newsroom writing-desk aesthetic: warm paper, deep pine ink,
+   mustard for meta/tags, brick for destructive actions.
+   --------------------------------------------------------------- */
+:root {
+  --paper: #f5f1e8;
+  --paper-card: #fbf9f3;
+  --ink: #21201c;
+  --ink-soft: #5b564c;
+  --ink-faint: #8b8577;
+  --rule: #ded6c3;
+  --rule-strong: #c9bfa6;
+
+  --accent: #2f5d50;
+  --accent-dark: #223f37;
+  --accent-2: #b3811f;
+  --accent-2-soft: #f0e3c4;
+  --danger: #8c2f39;
+  --danger-soft: #f3dfe0;
+
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'IBM Plex Mono', 'Courier New', monospace;
+
+  --radius: 3px;
+  --shadow-card: 0 1px 2px rgba(33, 32, 28, 0.06), 0 1px 0 rgba(33, 32, 28, 0.04);
+  --shadow-lift: 0 6px 20px rgba(33, 32, 28, 0.12);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  min-height: 100vh;
+  color: var(--ink);
+  background: var(--paper);
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(33,32,28,0.035) 1px, transparent 0);
+  background-size: 22px 22px;
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+input,
+textarea,
+select {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
